@@ -2,49 +2,47 @@
 
 ### Electronic Engineer · PhD in Electronics · Control & Embedded Systems
 
-Soy un **Ingeniero Electrónico con Doctorado en Electrónica**, trabajando en **automatic control, embedded systems, electronics, optimization, and computational engineering**.
-
-My interests include the design, simulation, implementation, and analysis of engineering systems, combining mathematical models with software and embedded hardware.
+Soy un **Ingeniero Electrónico con Doctorado en Electrónica**, trabajando en **control automático, sistemas embebidos, electrónica, optimización, e ingeniería computacional**. Mis intereses son el diseño, simulación, programación, robótica y la teoría de control, combinando modelos matemáticos con software y hardware de sistemas embebidos.  
 
 ---
 
 ## About Me
 
-- 🎓 **PhD in Electronics**
-- ⚙️ Electronic engineering and automatic control
-- 🤖 Embedded systems and robotics
-- 🛸 UAV control and trajectory optimization
-- 🧠 Nonlinear, chaotic, and intelligent systems
-- 🔌 Electronics and PCB design
-- 🌐 IoT and communication systems
-- 💻 Scientific and engineering programming
-- 📚 Technical and scientific documentation with LaTeX
+- 🎓 **Doctor en Electrónica**
+- ⚙️ Ingeniería electrónica y control automático
+- 💻 Científico, ingeniero y programador
+- 🤖 Sistemas embebidos y robótica
+- 🛸 Control de UAV y optimización de trayectorias
+- 🧠 Sistemas inteligentes, caóticos y no-lineales, caóticos
+- 🔌 Circuitos electrónicos y diseño de PCB
+- 🌐 IoT y sistemas de comunicación
+- 📚 Documentación técnica y científica 
 
 ---
 
 ## Research
 
-My research interests include the development of control and computational methods for nonlinear and complex systems.
+Mis intereses de investigación incluyen el desarrollo de control y métodos computacionales para sistemas no-lineales y complejos.
 
 ### Current areas of interest
 
-**Automatic Control**
-- Nonlinear control
-- Predefined-time control
-- Synchronization of dynamical systems
-- PID and advanced control strategies
+**Control Automático**
+- Control no lineal
+- Control de tiempo predefinido (Predefined-time control)
+- Sincronización de sistemas dinámicos
+- PID y estrategias avanzadas de control
 
-**Optimization**
-- Differential Evolution
-- Adaptive Particle Swarm Optimization
-- Optimization of UAV flight controllers
-- Trajectory planning and optimization
+**Optimización**
+- Algoritmos de Evolución Diferencial (DE)
+- Algoritmos de optimización adaptativa de enjambre de partículas (APSO)
+- Optimización de controladores de vuelos de UAV
+- Planeación y optimización de trayectorias robóticas 
 
-**Chaotic Systems**
-- Chaotic synchronization
-- Lorenz-type systems
-- Chaotic neural networks
-- Cooperative chaotic exploration
+**Sistemas Caóticos**
+- Sincronización caótica
+- Sistemas tipo Lorenz
+- Redes Neuronales Caóticas
+- Exploración caótica cooperativa
 
 **Embedded & Distributed Systems**
 - Raspberry Pi
