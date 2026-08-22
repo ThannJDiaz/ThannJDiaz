@@ -2,6 +2,8 @@
 
 ### Electronic Engineer · PhD in Electronics · Control & Embedded Systems
 
+![https://github.com/ThannJDiaz](./Profile.png)
+
 Soy un **Ingeniero Electrónico con Doctorado en Electrónica**, trabajando en **control automático, sistemas embebidos, electrónica, optimización, e ingeniería computacional**. Mis intereses son el diseño, simulación, programación, robótica y la teoría de control, combinando modelos matemáticos con software y hardware de sistemas embebidos.  
 
 ---
@@ -44,38 +46,38 @@ Mis intereses de investigación incluyen el desarrollo de control y métodos com
 - Redes Neuronales Caóticas
 - Exploración caótica cooperativa
 
-**Embedded & Distributed Systems**
+**Sistemas Embebidos y Distribuidos**
 - Raspberry Pi
 - Arduino
 - MQTT
-- Real-time and distributed implementations
-- Sensor and data acquisition systems
+- Implementación Real-time
+- Sensores y tarjetas de adquisición de datos 
 
 ---
 
-## Selected Projects
+## Projects
 
 ### 🛸 UAV Flight Control & Optimization
 
-Development and optimization of control strategies for UAVs using nonlinear control techniques and evolutionary optimization algorithms.
+Desarrollo y optimización de estrategias de control para UAVs, utilizando técnicas de control no-lineal y algoritmos evolutivos para optimización. 
 
-**Technologies:** MATLAB · Python · Control Systems · Optimization
+**Tecnologías:** MATLAB · Python · Control Systems · Optimization · DE · APSO · Chaotic Systems
 
 ---
 
 ### 🌀 Predefined-Time Synchronization of Chaotic Systems
 
-Implementation and analysis of predefined-time controllers for synchronization of Lorenz-type chaotic systems.
+Diseño e implementación de controladores en tiempo predefinido para sincronización de sistemas caóticos tipo Lorenz.
 
-**Technologies:** MATLAB · Raspberry Pi · MQTT · Embedded Systems
+**Tecnologías:** MATLAB · Python · Raspberry Pi · MQTT · Embedded Systems
 
 ---
 
 ### 🤖 Cooperative Chaotic Exploration
 
-Exploration strategy combining **Ant Colony Optimization (ACO)** and **Chaotic Hopfield Neural Networks** for cooperative autonomous systems.
+Estrategias de exploración cooperativa para sistemas  Exploration strategy combining **Ant Colony Optimization (ACO)** and **Chaotic Hopfield Neural Networks** for cooperative autonomous systems.
 
-**Technologies:** MATLAB · Python · Neural Networks · Optimization
+**Tecnologías:** MATLAB · Python · Chaotic Neural Networks · Optimization
 
 ---
 
@@ -83,7 +85,7 @@ Exploration strategy combining **Ant Colony Optimization (ACO)** and **Chaotic H
 
 Implementation of chaotic neural models and Kalman observers for image encryption in distributed embedded systems.
 
-**Technologies:** MATLAB · Raspberry Pi · MQTT · Image Processing
+**Tecnologías:** MATLAB · Raspberry Pi · MQTT · Image Processing
 
 ---
 
@@ -91,7 +93,7 @@ Implementation of chaotic neural models and Kalman observers for image encryptio
 
 Development of educational and engineering projects using microcontrollers, sensors, actuators, and communication modules.
 
-**Technologies:** Arduino · C/C++ · Embedded Systems · Electronics
+**Tecnologías:** Arduino · C/C++ · Embedded Systems · Electronics
 
 ---
 
@@ -121,9 +123,9 @@ Development of educational and engineering projects using microcontrollers, sens
 
 `LaTeX` · `Biber` · `Markdown`
 
----
+![https://github.com/ThannJDiaz](./Banner.png)
 
-## 📚 Publications & Academic Work
+<!-- ## 📚 Publications & Academic Work
 
 My academic work focuses on **control systems, chaotic dynamics, optimization, embedded implementations, and intelligent systems**.
 
@@ -159,8 +161,6 @@ My repositories contain a combination of:
 
 ## 📫 Connect
 
-If you are interested in **control systems, electronics, embedded systems, robotics, optimization, or scientific computing**, feel free to explore my repositories and projects.
-
----
+If you are interested in **control systems, electronics, embedded systems, robotics, optimization, or scientific computing**, feel free to explore my repositories and projects. -->
 
 > **From mathematical models to real-world engineering systems.**
